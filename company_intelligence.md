@@ -1,17 +1,17 @@
-# Compiled Corporate & Agency Intelligence Digest - November 24, 2026
+# Compiled Corporate & Agency Intelligence Digest - December 01, 2026
 
 | Entity Name | Corporate Headquarters | Executive Leadership | Operational Profile / Footprint |
 | :--- | :--- | :--- | :--- |
-| Flexport | N/A (Information not provided in source data) | N/A (Information not provided in source data) | N/A (Information not provided in source data) |
-| Matson | N/A | N/A | N/A |
+| Flexport | Not provided in the given search results. | Not provided in the given search results. | Not provided in the given search results. |
+| Matson | Not provided in data | Not provided in data | Not provided in data |
 | Crowley | N/A | N/A | N/A |
-| Marine Exchange of the San Francisco Bay Region | N/A | N/A | N/A |
-| Cal Poly Maritime Academy | N/A | N/A | N/A |
-| Port of Oakland | Extraction Processing Error | N/A | N/A |
-| Port of San Francisco | Information not found in provided data. | Information not found in provided data. | Information not found in provided data. |
-| Port of Richmond | N/A | N/A | No information about operations, headquarters, or leadership is available in the provided text. |
-| Port of Benicia | N/A | N/A | N/A |
-| Port of West Sacramento | Information not available | Information not available | Information not available |
-| Port of Stockton | Information not available in provided data | Information not available in provided data | Information not available in provided data |
-| Port of Redwood City | Information not available in provided data | Information not available in provided data | Information not available in provided data |
-| Global Grant Services | Not available in provided data | Not available in provided data | Not available in provided data |
+| Marine Exchange of the San Francisco Bay Region | Not Found | Not Found | Not Found |
+| Cal Poly Maritime Academy | Not found in provided data | Not found in provided data | Not found in provided data |
+| Port of Oakland | N/A | N/A | N/A |
+| Port of San Francisco | N/A in provided data | N/A in provided data | N/A in provided data |
+| Port of Richmond | Not found in provided data | Not found in provided data | Not found in provided data |
+| Port of Benicia | Not provided in data | Not provided in data | Not provided in data |
+| Port of West Sacramento | Not found in provided data | Not found in provided data | Not found in provided data |
+| Port of Stockton | N/A | N/A | N/A |
+| Port of Redwood City | N/A | N/A | N/A |
+| Global Grant Services | Undeterminable from provided data | Undeterminable from provided data | Undeterminable from provided data |
