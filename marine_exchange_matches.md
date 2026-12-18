@@ -1,4 +1,4 @@
-# Marine Exchange Event Scan Results - December 17, 2026
+# Marine Exchange Event Scan Results - December 18, 2026
 
 * **Event Title:** HSC January 2027 Meeting
   * **Date:** January 14, 2027
